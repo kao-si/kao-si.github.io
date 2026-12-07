@@ -157,6 +157,8 @@ permalink: /reading/
 
 - 周恩來 （陳兼）
 
+- 苦命天子：咸豐皇帝奕詝 （茅海建）
+
 ## Fiction
 
 - 紅樓夢（曹雪芹，脂硯齋）
@@ -218,3 +220,5 @@ permalink: /reading/
 - 3D Negotiation (David Lax, James Sebenius)
 
 - The Little Book of Common Sense Investing (John Bogle)
+
+- A Random Walk Down Wall Street (Burton Malkiel)

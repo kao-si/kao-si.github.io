@@ -24,8 +24,6 @@ permalink: /research/
 ## Selected Work in Progress
 
 1. Heterogeneous Effects of Attending an Elite Class: Combining Evidence from a Regression Discontinuity Design and a Natural Experiment
-2. Autonomy and Spontaneous Recovery
-3. Discount and Service Failure
 4. Recommendation in Fundraising Appeal
 5. Recruiter Preference for Candidate Profile Type
 6. Hunger and Beauty Perception
